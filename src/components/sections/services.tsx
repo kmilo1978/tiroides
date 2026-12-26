@@ -5,19 +5,19 @@ const services = [
     {
       title: "Evaluación Integral",
       description: "Historia clínica completa y examen físico detallado para identificar la causa exacta del desbalance tiroideo.",
-      image: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/1df2619e-61e7-480c-b9fe-1a1ae30e00b0/tiroides-Evaluacion-Integral-1769346123480.jpg?width=8000&height=8000&resize=contain",
+      image: "/tiroides-servicio.webp",
       alt: "Evaluación médica tiroides Medellín - Dr. Willmer Obregón"
     },
     {
       title: "Plan Personalizado",
       description: "Tratamiento con medicación, recomendaciones dietéticas y medidas prácticas adaptadas a tu rutina diaria.",
-      image: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/1df2619e-61e7-480c-b9fe-1a1ae30e00b0/Plan-Personalizado-tiroides-1769346032145.jpg?width=8000&height=8000&resize=contain",
+      image: "/tiroides-servicio.webp",
       alt: "Plan de tratamiento tiroides personalizado Medellín"
     },
     {
       title: "Seguimiento Continuo",
       description: "Monitoreo periódico con ajustes necesarios para asegurar tu mejora continua y bienestar a largo plazo.",
-      image: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/1df2619e-61e7-480c-b9fe-1a1ae30e00b0/Seguimiento-Continuo-tiroides-1769345971539.jpg?width=8000&height=8000&resize=contain",
+      image: "/tiroides-servicio.webp",
       alt: "Seguimiento médico desbalance tiroideo Medellín"
     }
 ];
